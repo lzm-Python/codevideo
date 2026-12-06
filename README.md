@@ -172,3 +172,9 @@ codevideo/
 | ![万花筒](samples/示例-万花筒.png) | ![进度环](samples/示例-进度环.png) |
 
 `samples/` 里还有四段 1080p 演示视频（`演示-*.mp4`）和一段 2x 抗锯齿样片，可以直接双击播放。
+
+## 许可
+
+本项目代码采用 MIT 许可，全文见 [LICENSE](LICENSE)。可自由使用、修改、商用与闭源分发，只需保留版权与许可声明；作者不对使用后果承担责任。
+
+打包进发行版的第三方组件不适用 MIT：ffmpeg（imageio-ffmpeg 提供的构建）通常为 LGPL 或 GPL，具体以其构建配置为准；Pillow 为 HPND；PyInstaller 为 GPL 加分发例外条款，可分发其打包出的闭源产物。商用分发前请自行确认 ffmpeg 所采用的许可。
