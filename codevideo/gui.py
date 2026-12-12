@@ -727,7 +727,9 @@ class App:
             "每帧由脚本绘制 → ffmpeg 编码 → MP4。\n"
             "多进程并行渲染，支持 720p ~ 4K。\n\n"
             f"ffmpeg: {ff}\n"
-            f"进程数: {engine.default_workers()}")
+            f"进程数: {engine.default_workers()}\n\n"
+            "© 2026 Quiddre (LZM). All Rights Reserved.\n"
+            "本软件为 Quiddre 生态系统的一部分，遵循开源协议，30年不闭源。")
 
     # -- 设置 -------------------------------------------------------------
     def _load_settings(self) -> None:
